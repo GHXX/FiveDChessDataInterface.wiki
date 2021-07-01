@@ -6,4 +6,4 @@ The data interface is used to make custom variants and memory edit 5D Chess with
 
 # Help
 
-If you need help setting up or running the data interface please go over to the [Custom Variants Discord Server](https://discord.gg/6TwygQY5GF).
+If you need help setting up or running the data interface please go over to the [Custom Variants Discord Server](https://discord.gg/K9mB3rKPkp).
