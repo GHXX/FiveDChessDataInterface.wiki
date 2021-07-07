@@ -1,6 +1,6 @@
 # About the visual studio version
 
-The visual studio version of the code is for the people interested in reverse engineering the game and testing out new variants. It is not for the average end-user just wanting to play some custom variants, for that check out the standalone installation guide. The visual studio version of the code lets you use example snippets to test custom variants as well as other snippets like the tread trap as well as still haveing the ability to load predefined variants and change settings like the standalone version.
+The visual studio version of the code is for the people interested in reverse engineering the game and testing out new variants. It is not for the average end-user just wanting to play some custom variants, for that check out the standalone installation guide. The visual studio version of the code lets you use example snippets to test custom variants as well as other snippets like the tread trap as well as still having the ability to load predefined variants and change settings like the standalone version.
 
 
 # Installation
