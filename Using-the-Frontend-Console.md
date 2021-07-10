@@ -10,3 +10,8 @@ To load predefined variants offline you must first run 5D Chess and then run the
 # Loading Predefined Variants Online
 
 Loading predefined variants online is similar to loading them offline. To start, run 5D Chess and then the console app. Then enter "2" for online variants. The console will prompt you to start a game at which point it will enable tread trapping and pause the game with a black screen. Then, the console will load the numbered list of predefined variants. To choose a variant to play, enter the number next to the variant you want to play in the console app. At that point, the game will unpause and will load the variant you chose. Keep in mind that you need an internet connection to pull the list of predefined variants from the GitHub repo. The list will automatically update with any changes and additions.
+
+
+# Changine Settings in the Console
+
+To change settings in the console, run 5D Chess and then the console. Then enter 3 into the console to access the settings menu. Then a numbered list should appear with all available settings. To change a specific setting, enter the number next to that setting in the console. Then there should be several options to change the setting, choose the option you want. After that, you should have successfully changed the setting you wanted.
